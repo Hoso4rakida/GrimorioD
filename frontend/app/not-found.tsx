@@ -1,8 +1,17 @@
+import UI from "@/components/ui"
+import Image from "next/image";
+import Link from "next/link";
+
 function NotFound() {
   return (
-    <div className="min-h-screen flex items-center justify-center text-2xl">
-      Página Não encontrada
-    </div>
+    <UI>
+      <Link href="/">
+        <Image src="/logoHeader.svg" alt="Menu" width={40} height={40} className="w-full" />
+      </Link>
+      <div className="flex items-center justify-center text-2xl mt-8">
+        Página Não encontrada
+      </div>
+    </UI>
   );
 }
 

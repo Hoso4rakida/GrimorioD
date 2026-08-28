@@ -29,7 +29,7 @@ function Card({ imagem, sistema, sistemaImg, nomePersonagem }: DadosLayout) {
           alt="Logo"
           width={80}
           height={80}
-          className="w-20 h-20 bg-cover bg-[#FFFFFF] p-3 rounded-full -translate-y-10 -translate-x-1/2"
+          className="w-20 h-20 bg-cover bg-[#FFFFFF] p-3 rounded-full -translate-y-[90%] -translate-x-1/2"
         />
       </div>
     </div>
