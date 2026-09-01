@@ -1,9 +1,17 @@
 import Image from "next/image";
 import UI from "@/components/ui";
+import System from "@/components/System";
+import Link from 'next/link';
 
 function Perfil() {
   return (
     <UI>
+      <div className="flex justify-center mb-6">
+        <Link href="/fichas" className="relative flex items-center justify-center cursor-pointer">
+          <Image src="/icon.svg" alt="Menu" width={50} height={50} className="w-20 h-20" />
+        </Link>
+        <h1 className="text-2xl m-auto">Perfil</h1>
+      </div>
       <div className="w-full text-center pb-4">
         <h1 className="text-2xl py-2">Carlinhos GóGó</h1>
         <div className="relative w-50 h-50 m-auto">
@@ -34,6 +42,13 @@ function Perfil() {
       </div>
       <div className="items-center m-4">
         <h2 className="text-xl text-center">Fichas criadas</h2>
+      </div>
+
+      <div className="flex flex-wrap items-center justify-center gap-4">
+        <System nome="Grimorio do coração" />
+        <System nome="Colapso" />
+        <System nome="Fallen world" />
+        <System nome="Kaibutsu" />
       </div>
     </UI>
   );

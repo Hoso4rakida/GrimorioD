@@ -8,14 +8,14 @@ interface props {
 
 function Board({ imagem, nome, Players }: props) {
   return (
-    <div className="border-8 border-white my-2 shadow-md rounded-lg h-40">
-      <div className="relative w-full h-full overflow-hidden">
+    <div className="border-8 border-white my-2 shadow-md rounded-lg h-40 w-85">
+      <div className="relative w-full h-full overflow-hidden object-cover">
         <Image
           src={imagem}
           alt="Imagem da mesa"
-          fill
-          sizes="100%"
-          className="object-cover"
+          width={160}
+          height={320}
+          className="object-cover h-full w-full"
         />
       </div>
       <div className="flex justify-between -translate-y-[90%]">

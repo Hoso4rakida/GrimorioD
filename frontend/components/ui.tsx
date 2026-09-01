@@ -11,7 +11,7 @@ interface MolduraLayoutProps{
 
 function UI({children}: MolduraLayoutProps){
     return(
-    <div className="fixed inset-0 min-h-screen bg-[#0F172A] p-2 sm:p-3 md:p-4 z-0 pb-14">{/* Moldura */}
+    <div className="fixed inset-0 min-h-screen bg-[#0F172A] p-2 sm:p-3 md:p-4 z-0 pb-14 md:pb-14">{/* Moldura */}
       <div className="absolute inset-2 sm:inset-3 md:inset-4 rounded-3xl bg-[#0F172A]/80 pointer-events-none">
       </div>
       <div className="relative w-full h-full bg-[#F6F5EE] rounded-[20px] overflow-y-auto shadow-inner z-10 px-4 pt-10 pb-20">

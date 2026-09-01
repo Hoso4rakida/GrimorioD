@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 import useEmblaCarousel from "embla-carousel-react";
 import UI from "@/components/ui";
+import System from "@/components/System";
 
 export default function Home() {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
@@ -104,6 +105,22 @@ export default function Home() {
             />
           ))}
         </div>
+      </div>
+
+      {/*Conteudo principal da pagina*/}
+      <div className="flex flex-col items-center justify-center mt-6">
+        <h1 className="text-2xl font-bold mb-4">Bem-vindo ao Grimório Digital</h1>
+        <p className="text-center max-w-xl mb-6">
+          Explore, crie e gerencie suas fichas de RPG de forma prática e
+          intuitiva. Com o Grimório Digital, você tem todas as ferramentas que
+          precisa para organizar suas aventuras e personagens em um só lugar.
+        </p>
+      </div>
+
+      {/* Sistemas modelos */}
+      <div className="flex flex-wrap items-center justify-center gap-4 mt-6">
+        <System nome="D&D 5.5e" imagem="/sistemas/dnd.jpeg" />
+        <System nome="Ordem Paranormal" imagem="/sistemas/op.jpg" />
       </div>
     </UI>
   );
