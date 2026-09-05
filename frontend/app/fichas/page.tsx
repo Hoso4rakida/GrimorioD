@@ -7,7 +7,7 @@ function Fichas() {
   return (
     <UI>
       <div className="flex justify-center mb-6">
-        <Link href="/fichas" className="relative flex items-center justify-center cursor-pointer">
+        <Link href="/" className="relative flex items-center justify-center cursor-pointer">
           <Image src="/icon.svg" alt="Menu" width={50} height={50} className="w-20 h-20" />
         </Link>
         <h1 className="text-2xl m-auto">Fichas</h1>

@@ -109,12 +109,7 @@ export default function Home() {
 
       {/*Conteudo principal da pagina*/}
       <div className="flex flex-col items-center justify-center mt-6">
-        <h1 className="text-2xl font-bold mb-4">Bem-vindo ao Grimório Digital</h1>
-        <p className="text-center max-w-xl mb-6">
-          Explore, crie e gerencie suas fichas de RPG de forma prática e
-          intuitiva. Com o Grimório Digital, você tem todas as ferramentas que
-          precisa para organizar suas aventuras e personagens em um só lugar.
-        </p>
+        <h1 className="text-2xl font-bold mb-4">Sistemas de exemplos</h1>
       </div>
 
       {/* Sistemas modelos */}

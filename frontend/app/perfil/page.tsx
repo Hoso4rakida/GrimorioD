@@ -2,17 +2,18 @@ import Image from "next/image";
 import UI from "@/components/ui";
 import System from "@/components/System";
 import Link from 'next/link';
+import { TiPlus } from "react-icons/ti";
 
 function Perfil() {
   return (
     <UI>
       <div className="flex justify-center mb-6">
-        <Link href="/fichas" className="relative flex items-center justify-center cursor-pointer">
+        <Link href="/" className="relative flex items-center justify-center cursor-pointer">
           <Image src="/icon.svg" alt="Menu" width={50} height={50} className="w-20 h-20" />
         </Link>
         <h1 className="text-2xl m-auto">Perfil</h1>
       </div>
-      <div className="w-full text-center pb-4">
+      <div className="text-center pb-4">
         <h1 className="text-2xl py-2">Carlinhos GóGó</h1>
         <div className="relative w-50 h-50 m-auto">
           <Image
@@ -40,8 +41,11 @@ function Perfil() {
           <span>2/10</span>
         </div>
       </div>
-      <div className="items-center m-4">
+      <div className="flex items-center m-4">
         <h2 className="text-xl text-center">Fichas criadas</h2>
+        <Link href="/playground" className="ml-2 p-2 rounded-full bg-[#22B2A7] hover:bg-[#1e8f85] transition-colors">
+          <TiPlus className="text-white" height="100%" />
+        </Link>
       </div>
 
       <div className="flex flex-wrap items-center justify-center gap-4">
