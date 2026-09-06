@@ -1,83 +1,85 @@
 "use client";
-import React, { useState } from "react";
+import { useState } from "react";
+import {Fields, Sheet} from "../../src/backend/server/server.fields";
+import dnd from "@/src/data/sistemasProntos/dnd.json";
 import UI from "@/components/ui";
 
-const exemplo = "a1:1b2:4b1:1";
+export default function PlaygroundPage() {
+  
+  const [schema] = useState<Sheet>(dnd);
 
-function Playground() {
-  const [texto, setTexto] = useState("");
+  const [data, setData] = useState<Record<string, string>>({});
 
-  const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
-    setTexto(event.target.value);
+  const handleChange = (id: string, value: string) => {
+    setData((prevData) => ({
+      ...prevData,
+      [id]: value,
+    }));
   };
-
-  function tratarComandos(comando: string) {
-    const matches = Array.from(comando.matchAll(/([a-zA-Z])(\d+):(\d+)/g));
-
-    if (matches.length === 0) {
-      return <p className="text-red-500">Nenhum comando válido encontrado.</p>;
-    }
-
-    return (
-      <div className="grid grid-cols-4 gap-2 my-4">
-        {matches.map((match, index) => {
-          const [, tipo, inicioStr, fimStr] = match;
-          const inicio = Number(inicioStr);
-          const fim = Number(fimStr);
-
-          
-          const gridStyle: React.CSSProperties = {
-            gridColumnStart: inicio,
-            gridColumnEnd: fim + 1,
-          };
-
-          const tiposTag: Record<string, React.ReactNode> = {
-            b: (
-              <input
-                id={`input-${index}`}
-                type="text"
-                value={texto}
-                onChange={handleChange}
-                placeholder="Escreva algo"
-                style={gridStyle}
-                className="border border-gray-300 rounded-full px-2 py-1 w-full shadow-md"
-              />
-            ),
-            a: (
-              <div style={gridStyle} className="p-2 rounded-full">
-                Nome
-              </div>
-            ),
-            c: (
-              <div
-                style={gridStyle}
-                className="bg-[#22B2A7] text-white p-2 rounded-full shadow-md"
-              >
-                Botão
-              </div>
-            ),
-          };
-
-          const chaveTipo = tipo.toLowerCase();
-
-          return (
-            <React.Fragment key={index}>
-              {tiposTag[chaveTipo] || (
-                <span style={gridStyle}>Tipo desconhecido ({tipo})</span>
-              )}
-            </React.Fragment>
-          );
-        })}
-      </div>
-    );
-  }
 
   return (
     <UI>
-      <h1 className="text-2xl font-bold">Você está no playground :D</h1>
-      {tratarComandos(exemplo)}
+      <div className="grid grid-cols-4 gap-4">
+        {
+          schema.map((item: Fields) => {
+
+            switch (item.type) {
+              case "text":
+                return (
+                  <div key={item.id} style={{ gridColumnStart: item.pos, gridColumnEnd: `span ${item.len}` }}>
+                    {item.field}
+                  </div>
+                );
+                case "TitleText":
+                return (
+                  <div key={item.id} style={{ gridColumnStart: item.pos, gridColumnEnd: `span ${item.len}` }}>
+                    <h1 className="text-2xl font-bold text-center">{item.field}</h1>
+                  </div>
+                );
+                case "input":
+                return (
+                  <div key={item.id} style={{ gridColumnStart: item.pos, gridColumnEnd: `span ${item.len}` }}>
+                    <input
+                      type="text"
+                      value={data[item.id] || ""}
+                      onChange={(e) => handleChange(item.id, e.target.value)}
+                      className="w-full border shadow-md border-gray-400 rounded-lg px-2 py-1 bg-white"
+                    />
+                  </div>
+                );
+                case "separator":
+                  return <hr className="border border-1" key={item.id} style={{ gridColumnStart: item.pos, gridColumnEnd: `span ${item.len}` }}/>
+                
+                case "imgDefault":
+                  return (
+                    <div key={item.id} style={{ gridColumnStart: item.pos, gridColumnEnd: `span ${item.len}` }}>
+                      <img src={item.value} alt={item.field} className="w-full h-auto" />
+                    </div>
+                  );
+                
+                case "bar":
+                  const bar = (item.actual || 0) / (item.max || 1) * 100;
+                  return (
+                    <div key={item.id} style={{ gridColumnStart: item.pos, gridColumnEnd: `span ${item.len}` }}>
+                      <div className="w-full bg-gray-200 border h-full border-gray-400 rounded-lg">
+                        <div
+                          className="h-full rounded-lg bg-[#f66868]"
+                          style={{ width: `${bar}%`, backgroundColor: item.color }}
+                        />
+                        <div className="flex justify-between px-1 transform -translate-y-6">
+                          <span>{item.actual}</span>
+                          <span>{item.max}</span>
+                        </div>
+                      </div>
+                    </div>
+                  );
+
+                default:
+                return null;
+            }      
+          })
+        }       
+      </div>
     </UI>
   );
 }
-
-export default Playground;

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "logo",
+    "type": "imgDefault",
+    "value": "/sistemas/dndnobg.png",
+    "field": "Logo",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "sistema",
+    "type": "TitleText",
+    "field": "Dungeons & Dragons 5.5",
+    "pos": 2,
+    "len": 3
+  },
+  {
+    "id": "PersonagemNome",
+    "type": "text",
+    "field": "Nome",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "dadoNome",
+    "type": "input",
+    "value": "",
+    "field": "Nome do personagem",
+    "pos": 2,
+    "len": 4
+  },
+  {
+    "id": "textClasse",
+    "type": "text",
+    "field": "Classe",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "inputClasse",
+    "type": "input",
+    "value": "",
+    "field": "Classe do personagem",
+    "pos": 2,
+    "len": 4
+  },
+  {
+    "id": "textRaca",
+    "type": "text",
+    "field": "Raça",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "inputRaca",
+    "type": "input",
+    "value": "",
+    "field": "Raça do personagem",
+    "pos": 2,
+    "len": 4
+  },
+  {
+    "id": "separador",
+    "type": "separator",
+    "pos": 1,
+    "len": 4
+  },
+  {
+    "id": "textVida",
+    "type": "text",
+    "field": "Vida",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "barVida",
+    "type": "bar",
+    "max": 12,
+    "actual": 8,
+    "pos": 2,
+    "len": 4,
+    "color": "#f66868"
+  },
+    {
+    "id": "textStamina",
+    "type": "text",
+    "field": "Stamina",
+    "pos": 1,
+    "len": 1
+  },
+    {
+    "id": "barStamina",
+    "type": "bar",
+    "max": 12,
+    "actual": 8,
+    "pos": 2,
+    "len": 4,
+    "color": "#9797ff"
+  },
+  {
+    "id": "separ2",
+    "type": "separator",
+    "pos": 1,
+    "len": 4
+  },
+  {
+    "id": "textAtributos",
+    "type": "TitleText",
+    "field": "Atributos",
+    "pos": 2,
+    "len": 2
+  },
+  {
+    "id": "forText",
+    "type": "text",
+    "field": "Força",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "forInput",
+    "type": "input",
+    "value": "",
+    "field": "Força do personagem",
+    "pos": 2,
+    "len": 1
+  },
+  {
+    "id": "desText",
+    "type": "text",
+    "field": "Destreza",
+    "pos": 3,
+    "len": 1
+  },
+  {
+    "id": "desInput",
+    "type": "input",
+    "value": "",
+    "field": "Destreza do personagem",
+    "pos": 4,
+    "len": 1
+  },
+  {
+    "id": "conText",
+    "type": "text",
+    "field": "Constituição",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "conInput",
+    "type": "input",
+    "value": "",
+    "field": "Constituição do personagem",
+    "pos": 2,
+    "len": 1
+  },
+  {
+    "id": "intText",
+    "type": "text",
+    "field": "Inteligência",
+    "pos": 3,
+    "len": 1
+  },
+  {
+    "id": "intInput",
+    "type": "input",
+    "value": "",
+    "field": "Inteligência do personagem",
+    "pos": 4,
+    "len": 1
+  },
+  {
+    "id": "sabText",
+    "type": "text",
+    "field": "Sabedoria",
+    "pos": 1,
+    "len": 1
+  },
+  {
+    "id": "sabInput",
+    "type": "input",
+    "value": "",
+    "field": "Sabedoria do personagem",
+    "pos": 2,
+    "len": 1
+  },
+  {
+    "id": "carText",
+    "type": "text",
+    "field": "Carisma",
+    "pos": 3,
+    "len": 1
+  },
+  {
+    "id": "carInput",
+    "type": "input",
+    "value": "",
+    "field": "Carisma do personagem",
+    "pos": 4,
+    "len": 1
+  }
+]
