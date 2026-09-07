@@ -9,7 +9,7 @@ interface DadosLayout {
 
 function Card({ imagem, sistema, sistemaImg, nomePersonagem }: DadosLayout) {
   return (
-    <div className="shadow-md w-78 h-112 bg-[#FFFFFF] hover:bg-[#b9b9b9] rounded-3xl pt-2 my-5 cursor-pointer m-auto">
+    <div className="shadow-md w-78 h-112 bg-[#FFFFFF] hover:bg-[#b9b9b9] rounded-3xl pt-2 my-5 cursor-pointer">
       <div className="relative w-auto mx-2 h-100 m-auto rounded-3xl overflow-hidden">
         <Image
           src={imagem}
