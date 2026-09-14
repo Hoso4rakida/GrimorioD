@@ -5,7 +5,7 @@ import { useState, useMemo, type ReactNode } from "react";
 import { IoAlbumsOutline } from "react-icons/io5";
 import { IoIosReturnLeft, IoMdClose } from "react-icons/io";
 import { CgToolbarTop } from "react-icons/cg";
-import { Fields, Sheet } from "../../src/backend/server/server.fields";
+import type { Fields, Sheet } from "@/src/backend/server/server.fields";
 import dnd from "@/src/data/sistemasProntos/dnd.json";
 import Link from "next/link";
 

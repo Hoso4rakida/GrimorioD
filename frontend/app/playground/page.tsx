@@ -1,12 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { Fields, Sheet } from "../../src/backend/server/server.fields";
+import type { Fields, Sheet } from "@/src/backend/server/server.fields";
 import dnd from "@/src/data/sistemasProntos/dnd.json";
 import UI from "@/components/uiCreation";
 
-export default function PlaygroundPage() {
+function PlaygroundContent() {
   const searchParams = useSearchParams();
 
   const jsonName = searchParams.get("j") || "dnd";
@@ -131,5 +131,13 @@ export default function PlaygroundPage() {
         })}
       </div>
     </UI>
+  );
+}
+
+export default function PlaygroundPage() {
+  return (
+    <Suspense fallback={<div className="text-center text-slate-500 p-8">Carregando...</div>}>
+      <PlaygroundContent />
+    </Suspense>
   );
 }
