@@ -5,21 +5,27 @@
     "value": "/sistemas/dndnobg.png",
     "field": "Logo",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "sistema",
     "type": "TitleText",
     "field": "Dungeons & Dragons 5.5",
     "pos": 2,
-    "len": 3
+    "len": 3,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "PersonagemNome",
     "type": "text",
     "field": "Nome",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "dadoNome",
@@ -27,14 +33,18 @@
     "value": "",
     "field": "Nome do personagem",
     "pos": 2,
-    "len": 4
+    "len": 4,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "textClasse",
     "type": "text",
     "field": "Classe",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "inputClasse",
@@ -42,14 +52,18 @@
     "value": "",
     "field": "Classe do personagem",
     "pos": 2,
-    "len": 4
+    "len": 4,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "textRaca",
     "type": "text",
     "field": "Raça",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "inputRaca",
@@ -57,20 +71,26 @@
     "value": "",
     "field": "Raça do personagem",
     "pos": 2,
-    "len": 4
+    "len": 4,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "separador",
     "type": "separator",
     "pos": 1,
-    "len": 4
+    "len": 4,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "textVida",
     "type": "text",
     "field": "Vida",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "barVida",
@@ -79,43 +99,55 @@
     "actual": 8,
     "pos": 2,
     "len": 4,
-    "color": "#f66868"
+    "color": "#f66868",
+    "page": 2,
+    "pageName": "Atributos"
   },
-    {
+  {
     "id": "textStamina",
     "type": "text",
     "field": "Stamina",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
   },
-    {
+  {
     "id": "barStamina",
     "type": "bar",
     "max": 12,
     "actual": 8,
     "pos": 2,
     "len": 4,
-    "color": "#9797ff"
+    "color": "#9797ff",
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "separ2",
     "type": "separator",
     "pos": 1,
-    "len": 4
+    "len": 4,
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "textAtributos",
     "type": "TitleText",
     "field": "Atributos",
     "pos": 2,
-    "len": 2
+    "len": 2,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "forText",
     "type": "text",
     "field": "Força",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "forInput",
@@ -123,14 +155,18 @@
     "value": "",
     "field": "Força do personagem",
     "pos": 2,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "desText",
     "type": "text",
     "field": "Destreza",
     "pos": 3,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "desInput",
@@ -138,14 +174,18 @@
     "value": "",
     "field": "Destreza do personagem",
     "pos": 4,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "conText",
     "type": "text",
     "field": "Constituição",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "conInput",
@@ -153,14 +193,18 @@
     "value": "",
     "field": "Constituição do personagem",
     "pos": 2,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "intText",
     "type": "text",
     "field": "Inteligência",
     "pos": 3,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "intInput",
@@ -168,14 +212,18 @@
     "value": "",
     "field": "Inteligência do personagem",
     "pos": 4,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "sabText",
     "type": "text",
     "field": "Sabedoria",
     "pos": 1,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "sabInput",
@@ -183,14 +231,18 @@
     "value": "",
     "field": "Sabedoria do personagem",
     "pos": 2,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "carText",
     "type": "text",
     "field": "Carisma",
     "pos": 3,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   },
   {
     "id": "carInput",
@@ -198,6 +250,8 @@
     "value": "",
     "field": "Carisma do personagem",
     "pos": 4,
-    "len": 1
+    "len": 1,
+    "page": 1,
+    "pageName": "informações"
   }
 ]
