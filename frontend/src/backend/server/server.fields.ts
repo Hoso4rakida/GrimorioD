@@ -8,6 +8,8 @@ export interface Fields {
   actual?: number;
   max?: number;
   color?: string;
+  page?: number;
+  pageName?: string;
 }
 
 export type Sheet = Fields[];

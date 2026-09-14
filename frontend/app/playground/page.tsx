@@ -2,7 +2,7 @@
 import { useState } from "react";
 import {Fields, Sheet} from "../../src/backend/server/server.fields";
 import dnd from "@/src/data/sistemasProntos/dnd.json";
-import UI from "@/components/ui";
+import UI from "@/components/uiCreation";
 
 export default function PlaygroundPage() {
   
