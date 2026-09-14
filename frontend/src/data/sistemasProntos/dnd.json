@@ -7,7 +7,7 @@
     "pos": 1,
     "len": 1,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
     "id": "sistema",
@@ -16,72 +16,111 @@
     "pos": 2,
     "len": 3,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
-    "id": "PersonagemNome",
+    "id": "PersonagemNomeLabel",
     "type": "text",
-    "field": "Nome",
+    "field": "Nome do Personagem",
     "pos": 1,
     "len": 1,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
-    "id": "dadoNome",
+    "id": "PersonagemNomeInput",
     "type": "input",
     "value": "",
     "field": "Nome do personagem",
     "pos": 2,
     "len": 4,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
-    "id": "textClasse",
+    "id": "ClasseNivelLabel",
     "type": "text",
-    "field": "Classe",
+    "field": "Classe / Nível",
     "pos": 1,
     "len": 1,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
-    "id": "inputClasse",
+    "id": "ClasseNivelInput",
     "type": "input",
     "value": "",
-    "field": "Classe do personagem",
+    "field": "Ex: Guerreiro 3",
     "pos": 2,
     "len": 4,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
-    "id": "textRaca",
+    "id": "RacaLabel",
     "type": "text",
     "field": "Raça",
     "pos": 1,
     "len": 1,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
-    "id": "inputRaca",
+    "id": "RacaInput",
     "type": "input",
     "value": "",
     "field": "Raça do personagem",
     "pos": 2,
     "len": 4,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
   },
   {
-    "id": "separador",
-    "type": "separator",
+    "id": "AntecedenteLabel",
+    "type": "text",
+    "field": "Antecedente",
     "pos": 1,
+    "len": 1,
+    "page": 1,
+    "pageName": "Informações"
+  },
+  {
+    "id": "AntecedenteInput",
+    "type": "input",
+    "value": "",
+    "field": "Antecedente do personagem",
+    "pos": 2,
     "len": 4,
     "page": 1,
-    "pageName": "informações"
+    "pageName": "Informações"
+  },
+  {
+    "id": "AlinhamentoLabel",
+    "type": "text",
+    "field": "Alinhamento",
+    "pos": 1,
+    "len": 1,
+    "page": 1,
+    "pageName": "Informações"
+  },
+  {
+    "id": "AlinhamentoInput",
+    "type": "input",
+    "value": "",
+    "field": "Ex: Leal e Bom",
+    "pos": 2,
+    "len": 4,
+    "page": 1,
+    "pageName": "Informações"
+  },
+  {
+    "id": "titleVidaCombate",
+    "type": "TitleText",
+    "field": "Pontos de Vida & Status",
+    "pos": 1,
+    "len": 4,
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "textVida",
@@ -104,27 +143,102 @@
     "pageName": "Atributos"
   },
   {
-    "id": "textStamina",
+    "id": "BonusProficienciaLabel",
     "type": "text",
-    "field": "Stamina",
+    "field": "Bônus de Proficiência",
     "pos": 1,
     "len": 1,
     "page": 2,
     "pageName": "Atributos"
   },
   {
-    "id": "barStamina",
-    "type": "bar",
-    "max": 12,
-    "actual": 8,
+    "id": "BonusProficienciaInput",
+    "type": "input",
+    "value": "+2",
+    "field": "+2",
     "pos": 2,
-    "len": 4,
-    "color": "#9797ff",
+    "len": 1,
     "page": 2,
     "pageName": "Atributos"
   },
   {
-    "id": "separ2",
+    "id": "IniciativaLabel",
+    "type": "text",
+    "field": "Iniciativa",
+    "pos": 3,
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "IniciativaInput",
+    "type": "input",
+    "value": "",
+    "field": "+0",
+    "pos": 4,
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "DeslocamentoLabel",
+    "type": "text",
+    "field": "Deslocamento",
+    "pos": 1,
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "DeslocamentoInput",
+    "type": "input",
+    "value": "",
+    "field": "9m / 30ft",
+    "pos": 2,
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "TamanhoLabel",
+    "type": "text",
+    "field": "Tamanho",
+    "pos": 3,
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "TamanhoInput",
+    "type": "input",
+    "value": "",
+    "field": "Médio",
+    "pos": 4,
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "PercepcaoPassivaLabel",
+    "type": "text",
+    "field": "Percepção Passiva",
+    "pos": 1,
+    "len": 1,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "PercepcaoPassivaInput",
+    "type": "input",
+    "value": "",
+    "field": "10",
+    "pos": 2,
+    "len": 3,
+    "page": 2,
+    "pageName": "Atributos"
+  },
+  {
+    "id": "separadorAtributos",
     "type": "separator",
     "pos": 1,
     "len": 4,
@@ -134,11 +248,11 @@
   {
     "id": "textAtributos",
     "type": "TitleText",
-    "field": "Atributos",
-    "pos": 2,
-    "len": 2,
-    "page": 1,
-    "pageName": "informações"
+    "field": "Atributos Principais",
+    "pos": 1,
+    "len": 4,
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "forText",
@@ -146,18 +260,18 @@
     "field": "Força",
     "pos": 1,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "forInput",
     "type": "input",
     "value": "",
-    "field": "Força do personagem",
+    "field": "FOR",
     "pos": 2,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "desText",
@@ -165,18 +279,18 @@
     "field": "Destreza",
     "pos": 3,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "desInput",
     "type": "input",
     "value": "",
-    "field": "Destreza do personagem",
+    "field": "DES",
     "pos": 4,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "conText",
@@ -184,18 +298,18 @@
     "field": "Constituição",
     "pos": 1,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "conInput",
     "type": "input",
     "value": "",
-    "field": "Constituição do personagem",
+    "field": "CON",
     "pos": 2,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "intText",
@@ -203,18 +317,18 @@
     "field": "Inteligência",
     "pos": 3,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "intInput",
     "type": "input",
     "value": "",
-    "field": "Inteligência do personagem",
+    "field": "INT",
     "pos": 4,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "sabText",
@@ -222,18 +336,18 @@
     "field": "Sabedoria",
     "pos": 1,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "sabInput",
     "type": "input",
     "value": "",
-    "field": "Sabedoria do personagem",
+    "field": "SAB",
     "pos": 2,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "carText",
@@ -241,17 +355,17 @@
     "field": "Carisma",
     "pos": 3,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   },
   {
     "id": "carInput",
     "type": "input",
     "value": "",
-    "field": "Carisma do personagem",
+    "field": "CAR",
     "pos": 4,
     "len": 1,
-    "page": 1,
-    "pageName": "informações"
+    "page": 2,
+    "pageName": "Atributos"
   }
 ]
