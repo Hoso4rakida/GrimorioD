@@ -98,6 +98,26 @@ function PlaygroundContent() {
                     />
                   </div>
                 );
+              case "textInput":
+                
+              return(
+                  <div
+                    key={item.id}
+                    style={{
+                      gridColumnStart: item.pos,
+                      gridColumnEnd: `span ${item.len}`,
+                    }}
+                  >
+                    <span className="text-s">{item.text}</span>
+                    <input
+                      type="text"
+                      value={data[item.id] || ""}
+                      onChange={(e) => handleChange(item.id, e.target.value)}
+                      className="w-full border shadow-md border-gray-400 rounded-lg px-2 py-1 bg-white"
+                    />
+                  </div>
+                )
+
               case "bar":
                 const bar = ((item.actual || 0) / (item.max || 1)) * 100;
                 return (

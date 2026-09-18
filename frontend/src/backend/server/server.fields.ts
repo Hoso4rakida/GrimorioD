@@ -10,6 +10,7 @@ export interface Fields {
   color?: string;
   page?: number;
   pageName?: string;
+  text?: string;
 }
 
 export type Sheet = Fields[];

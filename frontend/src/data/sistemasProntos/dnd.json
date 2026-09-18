@@ -19,96 +19,56 @@
     "pageName": "Informações"
   },
   {
-    "id": "PersonagemNomeLabel",
-    "type": "text",
-    "field": "Nome do Personagem",
-    "pos": 1,
-    "len": 1,
-    "page": 1,
-    "pageName": "Informações"
-  },
-  {
-    "id": "PersonagemNomeInput",
-    "type": "input",
+    "id": "NomeInputPersonagem",
+    "type": "textInput",
     "value": "",
     "field": "Nome do personagem",
-    "pos": 2,
-    "len": 4,
-    "page": 1,
-    "pageName": "Informações"
-  },
-  {
-    "id": "ClasseNivelLabel",
-    "type": "text",
-    "field": "Classe / Nível",
+    "text": "Nome do personagem",
     "pos": 1,
-    "len": 1,
-    "page": 1,
-    "pageName": "Informações"
-  },
-  {
-    "id": "ClasseNivelInput",
-    "type": "input",
-    "value": "",
-    "field": "Ex: Guerreiro 3",
-    "pos": 2,
     "len": 4,
     "page": 1,
     "pageName": "Informações"
   },
-  {
-    "id": "RacaLabel",
-    "type": "text",
+    {
+    "id": "ClasseNivel",
+    "type": "textInput",
+    "value": "",
+    "field": "Classe / Nivel",
+    "text": "Classe / Nivel",
+    "pos": 1,
+    "len": 4,
+    "page": 1,
+    "pageName": "Informações"
+  },
+      {
+    "id": "Raca",
+    "type": "textInput",
+    "value": "",
     "field": "Raça",
+    "text": "Raça",
     "pos": 1,
-    "len": 1,
+    "len": 2,
     "page": 1,
     "pageName": "Informações"
   },
-  {
-    "id": "RacaInput",
-    "type": "input",
+        {
+    "id": "Antencedente",
+    "type": "textInput",
     "value": "",
-    "field": "Raça do personagem",
-    "pos": 2,
-    "len": 4,
-    "page": 1,
-    "pageName": "Informações"
-  },
-  {
-    "id": "AntecedenteLabel",
-    "type": "text",
     "field": "Antecedente",
-    "pos": 1,
-    "len": 1,
+    "text": "Antecedente",
+    "pos": 3,
+    "len": 2,
     "page": 1,
     "pageName": "Informações"
   },
   {
-    "id": "AntecedenteInput",
-    "type": "input",
+    "id": "Alinhamento",
+    "type": "textInput",
     "value": "",
-    "field": "Antecedente do personagem",
-    "pos": 2,
-    "len": 4,
-    "page": 1,
-    "pageName": "Informações"
-  },
-  {
-    "id": "AlinhamentoLabel",
-    "type": "text",
     "field": "Alinhamento",
+    "text": "Alinhamento",
     "pos": 1,
-    "len": 1,
-    "page": 1,
-    "pageName": "Informações"
-  },
-  {
-    "id": "AlinhamentoInput",
-    "type": "input",
-    "value": "",
-    "field": "Ex: Leal e Bom",
-    "pos": 2,
     "len": 4,
     "page": 1,
     "pageName": "Informações"
